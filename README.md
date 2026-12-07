@@ -152,6 +152,9 @@ The program separates input reading, processing, and output control to make the 
 
 This activity demonstrates how a push button can be used to enable and disable analog brightness control. The potentiometer provides the brightness setting, while the button determines whether the output is active. The organized program and scaling function make the system easier to test and understand.
 
+ ## Photos and Demonstration Video
+- **Button-controlled LED demonstration:** [Watch demonstration video]([PASTE_GOOGLE_DRIVE_VIDEO_LINK_HERE](https://drive.google.com/file/d/1K7HBayQmxtgDC-yezCQZd-z_DTVcv4fm/view?usp=drive_link))
+
 ## Submission Checklist
 
 - [ ] Organized source code
