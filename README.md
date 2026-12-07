@@ -147,7 +147,7 @@ Record the raw potentiometer reading and corresponding PWM duty at three differe
 The diagram below shows the ESP32 connections for the button-controlled LED brightness activity.
 
 ![Labeled Lab 5 wiring diagram](<img width="1536" height="1024" alt="ESP32 Button-Controlled LED Brightness Circuit" src="https://github.com/user-attachments/assets/d3beb622-4dfc-4ca1-a8a6-0b03a13e4020" />
-)
+
 ## Results and Discussion
 
 The LED is expected to remain OFF when the button is released, even if the potentiometer is rotated. When the button is held, the LED brightness should increase or decrease according to the potentiometer position.
@@ -159,7 +159,7 @@ The program separates input reading, processing, and output control to make the 
 This activity demonstrates how a push button can be used to enable and disable analog brightness control. The potentiometer provides the brightness setting, while the button determines whether the output is active. The organized program and scaling function make the system easier to test and understand.
 
  ## Photos and Demonstration Video
-- **Button-controlled LED demonstration:** [Watch demonstration video]((https://drive.google.com/file/d/1K7HBayQmxtgDC-yezCQZd-z_DTVcv4fm/view?usp=drive_link))
+- **Button-controlled LED demonstration:** [Watch demonstration video](https://drive.google.com/file/d/1K7HBayQmxtgDC-yezCQZd-z_DTVcv4fm/view?usp=drive_link)
 
 ## Submission Checklist
 
