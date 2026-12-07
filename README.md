@@ -161,11 +161,3 @@ This activity demonstrates how a push button can be used to enable and disable a
  ## Photos and Demonstration Video
 - **Button-controlled LED demonstration:** [Watch demonstration video](https://drive.google.com/file/d/1K7HBayQmxtgDC-yezCQZd-z_DTVcv4fm/view?usp=drive_link)
 
-## Submission Checklist
-
-- [ ] Organized source code
-- [ ] Labeled circuit diagram or wiring photo
-- [ ] Demonstration of button-controlled brightness
-- [ ] Completed required test table
-- [ ] Completed low, middle, and high brightness table
-- [ ] Expected-versus-observed results
